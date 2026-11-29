@@ -49,7 +49,7 @@ Web (the site in the phone's browser)
 Do NOT sign up: new accounts need an e-mail confirmation you cannot do. Sign in with the
 shared test account:
 - E-mail: umeshpkhiste@gmail.com
-- Password: {{TEST_PASSWORD}}
+- Password: Priti@15021986
 If the app asks you to accept the Terms and Privacy Policy, tick both boxes and continue.
 If it offers fingerprint, PIN, app lock or message backup, choose "Not now" / skip.
 Several testers share this account at the same time: records you did not create are normal,
