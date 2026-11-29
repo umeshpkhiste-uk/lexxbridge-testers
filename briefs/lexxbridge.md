@@ -48,7 +48,7 @@ Web (the site in the phone's browser)
 ## Logging in
 Do NOT sign up: new accounts need an e-mail confirmation you cannot do. Sign in with the
 shared test account:
-- E-mail: {{TEST_EMAIL}}
+- E-mail: umeshpkhiste@gmail.com
 - Password: {{TEST_PASSWORD}}
 If the app asks you to accept the Terms and Privacy Policy, tick both boxes and continue.
 If it offers fingerprint, PIN, app lock or message backup, choose "Not now" / skip.
