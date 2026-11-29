@@ -214,5 +214,59 @@
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
+  },
+  {
+    "id": "sneha",
+    "platform": "android",
+    "profile": "Advocate, 31, practises in Pune district courts, prefers Marathi, uses dark mode at night.",
+    "goal": "Switch the app to Marathi, add a new client and a case for them, and schedule the next hearing.",
+    "locale": "mr-IN",
+    "geo": [18.5204, 73.8567],
+    "device": {"name": "Pixel 7, Android 14, dark", "profile": "pixel_7", "android_api": 34, "font_scale": 1.0, "theme": "dark"}
+  },
+  {
+    "id": "arun",
+    "platform": "android",
+    "profile": "Senior advocate, 58, Chennai High Court, large text, patchy mobile data in court.",
+    "goal": "See today's hearings on Home, open a case, and record a fee payment received from the client.",
+    "locale": "en-IN",
+    "geo": [13.0827, 80.2707],
+    "device": {"name": "Pixel 8, Android 15, large text, flaky network", "profile": "pixel_8", "android_api": 35, "font_scale": 1.3, "theme": "light", "network": "flaky"}
+  },
+  {
+    "id": "priya",
+    "platform": "android",
+    "profile": "Junior advocate, 26, Delhi, reads Hindi best, small budget phone.",
+    "goal": "Switch the app to Hindi and add a to-do for tomorrow, then check it in the calendar.",
+    "locale": "hi-IN",
+    "geo": [28.6139, 77.209],
+    "device": {"name": "Small phone, Android 10", "profile": "Nexus 5X", "android_api": 29, "font_scale": 1.15, "theme": "light"}
+  },
+  {
+    "id": "meera",
+    "platform": "ios",
+    "profile": "Advocate, 35, Mumbai, runs her own chamber, impatient with clutter.",
+    "goal": "Find a client's case, check its next hearing and use the fee calculator.",
+    "locale": "en-IN",
+    "geo": [19.076, 72.8777],
+    "device": {"simulator": "iPhone SE (3rd generation)", "ios": 18, "text_size": "large", "theme": "light"}
+  },
+  {
+    "id": "kabir",
+    "platform": "ios",
+    "profile": "Advocate, 42, Lucknow, Hindi first, works late in dark mode.",
+    "goal": "Review the fee ledger of a case and share or download the client statement.",
+    "locale": "hi-IN",
+    "geo": [26.8467, 80.9462],
+    "device": {"simulator": "iPhone 16", "ios": 18, "text_size": "medium", "theme": "dark"}
+  },
+  {
+    "id": "nisha",
+    "platform": "ios",
+    "profile": "Advocate, 50, Bengaluru, low vision, uses the largest text size.",
+    "goal": "Change the app theme, open the Privacy Policy, and add a meeting with a client.",
+    "locale": "en-IN",
+    "geo": [12.9716, 77.5946],
+    "device": {"simulator": "iPhone 16 Pro Max", "ios": 18, "text_size": "accessibility-extra-large", "theme": "light"}
   }
 ]
